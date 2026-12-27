@@ -1,0 +1,14 @@
+# OAuth credentials and tokens (keep private)
+credentials.json
+token.json
+
+# Large local demo video (>50 MB)
+AI Geeks(demo).mp4
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.env
